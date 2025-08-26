@@ -1,0 +1,171 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+header nav{
+    background-color: rgba(128, 128, 128, 0.146);
+}
+
+nav .display-none{
+    display: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+nav .display-none span{
+    /* margin-right: 45px; */
+    font-size: 15px;
+    text-transform: capitalize;
+}
+
+nav .display-none .wishlist{
+    
+    margin: 0px 40px;
+    position: relative;
+
+}
+nav .display-none .wishlist:hover .circle{
+    transform: translateY(-2px);
+
+}
+nav .display-none .wishlist .circle{
+    transition: transform .3s;
+    position: absolute;
+    top: -16px;
+    left: 3px;
+    background-color: red;
+    width: 20px;
+    text-align: center;
+    border-radius: 50%;
+    height: 20px;
+    color: white;
+    
+}
+nav .display-none .wishlist i{
+    color: blue;
+    font-size: 20px;
+}
+nav .display-none .wishlist .wishlistProduct{
+    display: none;
+    width: 146px;
+    background-color: white;
+    padding: 0px 0px;
+    position: absolute;
+    top: 42px;
+    left: -21px;
+    z-index: 99;
+    text-align: center;
+    border: 2px solid gray;
+    border-radius: 5px;
+}
+
+
+
+nav .display-none .wishlist .wishlistProduct .wishlist-content{
+    background-color: #80808033;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 15px;
+}
+/* //////////////////////////////////////// */
+#selected{
+    margin: 50px 0;
+    border-bottom: 2px solid gray;
+    height: fit-content;
+}
+#selected .container{
+    padding: 0 !important;
+    width: 83% !important;
+    
+    
+}
+#selected .container .productSelected{
+    margin-bottom: 45px;
+    text-align: center;
+}
+#selected .container .productSelected h4{
+    text-transform: capitalize;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+#selected .container .productSelected h4 a{
+    text-decoration: none;
+    color: gray;
+    margin-right: 10px;
+}
+#selected .container .productSelected h4 a:hover{
+    text-decoration: underline
+}
+#selected .content{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+#selected .content .card{
+    width: 33%;
+}
+#selected .amount{
+    padding: 0px 5px;
+    border: 1px solid gray;
+    border-radius: 9px;
+    font-size: 17px;
+    
+    cursor: pointer;
+    font-weight: bold;
+    text-align: center;
+}
+
+#selected .total{
+    margin: 20px 0;
+    text-align: center;
+}
+#selected .total h4{
+    text-transform: capitalize;
+    font-size: 33px;
+    font-weight: bold;
+}
+/* ////////////////////// */
+
+#favorite{
+    margin: 50px 0;
+    
+    height: fit-content;
+}
+#favorite .container{
+    padding: 0 !important;
+    width: 83% !important;
+    
+    
+}
+#favorite .container .productFavorite{
+    margin-bottom: 45px;
+    text-align: center;
+}
+#favorite .container .productFavorite h4{
+    text-transform: capitalize;
+    font-size: 30px;
+    font-weight: bold;
+}
+#favorite .content{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+#favorite .content .card{
+    width: 33%;
+    text-align: center;
+}
+#favorite .content .card i{
+    color: red;
+    cursor: pointer;
+}
+
+
+
+

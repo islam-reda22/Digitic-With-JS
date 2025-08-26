@@ -1,0 +1,141 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+header nav{
+    background-color: rgba(128, 128, 128, 0.146);
+}
+
+nav .display-none{
+    display: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+nav .display-none span{
+    /* margin-right: 45px; */
+    font-size: 15px;
+    text-transform: capitalize;
+}
+
+nav .display-none .wishlist{
+    
+    margin: 0px 40px;
+    position: relative;
+
+}
+nav .display-none .wishlist:hover .circle{
+    transform: translateY(-2px);
+
+}
+nav .display-none .wishlist .circle{
+    transition: transform .3s;
+    position: absolute;
+    top: -16px;
+    left: 3px;
+    background-color: red;
+    width: 20px;
+    text-align: center;
+    border-radius: 50%;
+    height: 20px;
+    color: white;
+    
+}
+nav .display-none .wishlist i{
+    color: blue;
+    font-size: 20px;
+}
+nav .display-none .wishlist .wishlistProduct{
+    display: none;
+    width: 146px;
+    background-color: white;
+    padding: 0px 0px;
+    position: absolute;
+    top: 42px;
+    left: -21px;
+    z-index: 99;
+    text-align: center;
+    border: 2px solid gray;
+    border-radius: 5px;
+}
+
+
+
+nav .display-none .wishlist .wishlistProduct .wishlist-content{
+    background-color: #80808033;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 15px;
+}
+
+
+
+/* /////////// */
+main{
+    margin-top: 25px;
+}
+main .container{
+    width: 80%;
+    margin: auto;
+}
+main .search{
+    
+    margin: 10px 0;
+    display: flex;
+    justify-content: space-between;
+}
+main .search .list{
+    width: 25%;
+}
+
+main .search .input{
+    width: 55%;
+}
+main .search .button{
+    width: 15%;
+}
+main .search .button button{
+    width: 100%;
+}
+/* /////////////////////// */
+main .cards{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 30px 0px;
+}
+main .cards .card{
+    transition: all .5s;
+    text-align: center;
+    
+}
+main .cards .card:hover{
+    transform: scale(1.01);
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    border: 1px solid green;
+    
+}
+main .cards img{
+    height: 160px;
+}
+
+main .cards .card-title{
+    color: black;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+main .cards .card-text{
+    margin: 19px 0px;
+    text-transform: capitalize;
+}
+
+main .cards .add i{
+    color: black;
+    cursor: pointer;
+    margin-right: 10px;
+}
+/* //////////////////// */

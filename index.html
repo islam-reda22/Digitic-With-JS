@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <title>index</title>
+</head>
+<body>
+
+<!-- start header section  -->
+
+    <header>
+        <nav class="navbar">
+            <div class="container-fluid">
+                <a class="navbar-brand">
+                    <img src="imgs/header-logo.png" alt="logo">
+                </a>
+                <form class="d-flex" role="search">
+                    
+                    <button class="btn btn-outline-primary me-2 removel "  >login</button>
+                    <button class="btn btn-outline-success removes " >signup</button>
+                    <div class="display-none">
+                        <span>Hello, <span class="user-name"></span></span>
+                        <div class="wishlist">
+                            <div class="circle">
+                                <p id="count"></p>
+                            </div>
+                            <i class="fas fa-cart-plus" id="cart" onclick="displayCart()"></i>
+                            <div class="wishlistProduct">
+                                <!-- <div class="wishlist-content">
+                                    <p class="proudct-name">
+                                        iphone
+                                    </p>
+                                    <p class="proudct-price">price: 120$</p>
+                                    <span>-</span>
+                                    <span>1</span>
+                                    <span>+</span>
+                                </div> -->
+                                
+                                <div class="view">
+                                    <a href="whislist.html" class="view">View all Product</a>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="btn btn-outline-danger" id="logout" >logout</button>
+                    </div>
+                </form>
+            </div>
+        </nav>
+    </header>
+
+
+<!-- end header section  -->
+
+<!-- start main section  -->
+
+    <main>
+        <div class="container">
+            <div class="search">
+                <div class="list">
+                    <select class="form-select" aria-label="Default select example" id="type">
+                        <option selected value="tittle">Search by Product Name</option>
+                        <option value="category">Search by Product Category</option>
+                        
+                    </select>
+                </div>
+                <div class="input">
+                    <input type="search" class="form-control" id="search" placeholder="Search...">
+                </div>
+                <div class="button">
+                    <button class="btn btn-dark" id="okSearch">Search</button>
+                </div>
+            </div>
+            <!-- /////////////////// -->
+
+            <div class="cards" id="ProductContainer">
+
+                <!-- <div class="card" style="width: 18rem;">
+                    <img src="imgs/01_02.jpg" class="card-img-top" alt="watch">
+                    <div class="card-body">
+                        <h5 class="card-title">Golden Watch</h5>
+                        <p class="card-text">price: $400</p>
+                        <div class="add">
+                            <i class="fas fa-heart"></i>
+                            <a href="#" class="btn btn-primary" onclick="check()">Add to cart</a>
+                        </div>
+                    </div>
+                </div> -->
+            
+
+            </div>
+
+
+
+        </div>
+
+
+
+        
+    </main>
+
+
+
+<!-- end main section  -->
+    
+    
+
+
+
+    
+    
+    
+    
+    <script src="js/script.js"></script>
+    <script src="js/bootstrap.js"></script>
+    <script src="js/jquery-3.7.1.js"></script>
+    <script src="js/popper.min.js"></script>
+</body>
+</html>

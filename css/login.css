@@ -1,0 +1,26 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.row{
+    background-color: rgba(128, 128, 128, 0.146);
+}
+
+.main .container{
+    width: 70%;
+    margin:50px auto;
+
+}
+.main .form{
+    background-color: rgba(128, 128, 128, 0.048);
+    padding: 20px 30px;
+    border-radius: 10px;
+}
+.main .form p{
+    margin: 10px 0px;
+}
+.main .form p a{
+    text-decoration: none;
+}
