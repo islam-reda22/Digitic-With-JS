@@ -8,6 +8,15 @@ var logOut     = document.querySelector("#logout")
 
 var validateser = localStorage.getItem("loggedUserName")
 
+btnRemovel.addEventListener("click" , function(e){
+    e.preventDefault();
+    window.location.href = "../login.html"
+})
+btnRemoves.addEventListener("click" , function(e){
+    e.preventDefault();
+    window.location.href = "../register.html"
+})
+
 if(!validateser){
     btnRemovel.style.display = "block";
     btnRemoves.style.display = "block";
